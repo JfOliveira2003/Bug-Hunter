@@ -1,0 +1,45 @@
+udo pronto. O jogo está rodando em http://localhost:8080.
+
+  Como abrir:
+  - Abra no navegador: http://localhost:8080
+  - (servidor já está rodando em background)
+
+  Estrutura final do projeto:
+  jogos/
+  ├── index.html          # entry point (carrega Phaser via CDN)
+  ├── main.js             # config + GameState global
+  └── scenes/
+      ├── BootScene.js    # gera sprites por código (sem assets externos)
+      ├── MenuScene.js    # menu inicial
+      ├── GameScene.js    # Fases 1 (Userland) e 2 (Memory Heap)
+      ├── BossScene.js    # Fase 3 — Kernel Panic boss fight
+      ├── GameOverScene.js
+      └── VictoryScene.js # tela final com ranking de score
+
+  Controles: ← → mover · ↑/Espaço pular · X atirar patch
+
+  Mecânicas principais:
+  - 3 fases com final definido (boss → vitória)
+  - Sistema de HP (5 corações), score, knockback, invulnerabilidade pós-dano
+  - Pular em cima de inimigo = stomp (derrota e pula)
+  - HP regenera ao passar de fase
+  - Boss tem 3 padrões de ataque que ficam mais agressivos quando ele perde HP
+  (modo "rage" abaixo de 33%)
+  - Ranking de score na tela de vitória (D→S)
+
+  Originalidade: o tema "debugger explorando sistema corrompido" com nomes
+  técnicos (Userland, Memory Heap, Kernel Panic, segmentation fault) é um
+  conceito próprio — não é cópia de nenhum jogo existente.
+
+  Pra parar o servidor depois: mate o processo de Python que rodando em
+  background, ou feche o terminal.
+
+  Quer que eu ajuste algo (dificuldade, sons, mais fases, narrativa) ou prefere
+  testar primeiro?
+
+✻ Baked for 8m 37s · 1 shell still running
+
+※ recap: Construímos um jogo de plataforma 2D em Phaser.js (Bug Hunter, 3 fases 
+  com boss final) pra sua tarefa do curso, e ele já está rodando em 
+  http://localhost:8080. Próximo passo: abrir essa URL no navegador e testar. 
+  (disable recaps in /config)

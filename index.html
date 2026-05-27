@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Bug Hunter</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #050810;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: 'Courier New', monospace;
+      color: #00ff9d;
+      overflow: hidden;
+    }
+    #game-container {
+      box-shadow: 0 0 60px rgba(0, 255, 157, 0.25);
+      border: 1px solid #00ff9d33;
+    }
+    #banner {
+      position: absolute;
+      top: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 14px;
+      letter-spacing: 6px;
+      margin: 0;
+      opacity: 0.4;
+      pointer-events: none;
+    }
+    canvas { display: block; }
+  </style>
+</head>
+<body>
+  <div id="banner">// BUG HUNTER //</div>
+  <div id="game-container"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  <script src="sound.js"></script>
+  <script src="scenes/BootScene.js"></script>
+  <script src="scenes/MenuScene.js"></script>
+  <script src="scenes/GameScene.js"></script>
+  <script src="scenes/BossScene.js"></script>
+  <script src="scenes/GameOverScene.js"></script>
+  <script src="scenes/VictoryScene.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

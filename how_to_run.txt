@@ -1,0 +1,19 @@
+Quando voltar, basta navegar até a pasta do projeto e subir o servidor de
+  novo:
+
+  cd /home/fabricio.macedo/Documents/pessoal/jogos
+  python3 -m http.server 8080
+
+  Depois abra http://localhost:8080 no navegador.
+
+  Alternativas se quiser variar a porta (caso 8080 esteja ocupado):
+  python3 -m http.server 3000   # ou qualquer outra porta livre
+
+  Por que precisa de servidor? Phaser carrega texturas e arquivos via fetch, e
+  navegadores bloqueiam isso quando você abre o HTML direto pelo file:// (erro
+  de CORS). Servir via HTTP resolve.
+
+  Pra parar o servidor agora: Ctrl+C no terminal onde ele estiver rodando (ou
+  mate o processo Python).
+
+  O código fica salvo na pasta — nada se perde ao parar o servidor.

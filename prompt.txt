@@ -1,0 +1,7 @@
+ Ola, preciso fazer uma tarefa do meu curso de computação, essas sao as        
+  especificações: Essa tarefa tem como propósito a construção de um jogo        
+  digital completo e funcional, que rode preferencialmente em um navegador web. 
+   A única restrição para construção é que o jogo não poder ser uma cópia de    
+  nenhum outro jogo já existente.                                               
+  Tem que ser uma construção própria ou uma construção nova baseada em algum    
+  outro jogo existente, mas não uma cópia. 
